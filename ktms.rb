@@ -5,13 +5,13 @@
 class Ktms < Formula
   desc "Command-line administration of a Keystone (KTMS) gateway"
   homepage "https://github.com/ai-process/ktms"
-  version "1.5.1"
+  version "1.5.2"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ai-process/ktms/releases/download/v1.5.1/ktms_1.5.1_darwin_amd64.tar.gz"
-      sha256 "5ca2941f4c9218f8efaac637a33edeb16488da1b57756d2c10b61034ec9cdaa0"
+      url "https://github.com/ai-process/ktms/releases/download/v1.5.2/ktms_1.5.2_darwin_amd64.tar.gz"
+      sha256 "3ff2ef1795fbd44d9d22c946c3a76254f9c32db4ba1da08f8123e7b4ca2d2671"
 
       define_method(:install) do
         bin.install "ktms"
@@ -19,8 +19,8 @@ class Ktms < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ai-process/ktms/releases/download/v1.5.1/ktms_1.5.1_darwin_arm64.tar.gz"
-      sha256 "386ea5785026cb08f181728f2f78bd56e6599e06c290889d5e4dbd6894bf6b51"
+      url "https://github.com/ai-process/ktms/releases/download/v1.5.2/ktms_1.5.2_darwin_arm64.tar.gz"
+      sha256 "a94fedbc4e4071552fbd1feb854d8b599e7c462bac2f8a3a83254dc9cc8d92e9"
 
       define_method(:install) do
         bin.install "ktms"
@@ -31,16 +31,16 @@ class Ktms < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ai-process/ktms/releases/download/v1.5.1/ktms_1.5.1_linux_amd64.tar.gz"
-      sha256 "7d8fd26620597e301c284af180f926e76fba9101cac1000600e9558bbd7ec5de"
+      url "https://github.com/ai-process/ktms/releases/download/v1.5.2/ktms_1.5.2_linux_amd64.tar.gz"
+      sha256 "d5b59a5db92f4af65ad25bdf48daa9b06ad5cc49e54cb8e757df1cd77e1d5a11"
       define_method(:install) do
         bin.install "ktms"
         generate_completions_from_executable(bin/"ktms", "completion")
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ai-process/ktms/releases/download/v1.5.1/ktms_1.5.1_linux_arm64.tar.gz"
-      sha256 "33affcf2676b74f8f1d95747949d578aa7db85dfb67b326e320ec7f411e77331"
+      url "https://github.com/ai-process/ktms/releases/download/v1.5.2/ktms_1.5.2_linux_arm64.tar.gz"
+      sha256 "808929e87091100290099c6d3b7519590624431633fbaafba34c23105eabc97e"
       define_method(:install) do
         bin.install "ktms"
         generate_completions_from_executable(bin/"ktms", "completion")
