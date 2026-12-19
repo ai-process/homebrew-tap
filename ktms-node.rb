@@ -5,21 +5,21 @@
 class KtmsNode < Formula
   desc "Node agent that registers a local inference engine with KTMS"
   homepage "https://github.com/ai-process/ktms"
-  version "1.5.2"
+  version "1.5.3"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ai-process/ktms/releases/download/v1.5.2/ktms-node_1.5.2_darwin_amd64.tar.gz"
-      sha256 "b5ad089239838acee39f613c10774ca7e71d134e10ffba6ee8de514db86ae5be"
+      url "https://github.com/ai-process/ktms/releases/download/v1.5.3/ktms-node_1.5.3_darwin_amd64.tar.gz"
+      sha256 "bac6e032813f0803e471b283e2ed008c4843922d126679b30af11141433169bf"
 
       define_method(:install) do
         bin.install "ktms-node"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ai-process/ktms/releases/download/v1.5.2/ktms-node_1.5.2_darwin_arm64.tar.gz"
-      sha256 "7266fc4a7af094d13d2a20f6b2b004b8d765c84d2ed6fdc3960250d0b8d31388"
+      url "https://github.com/ai-process/ktms/releases/download/v1.5.3/ktms-node_1.5.3_darwin_arm64.tar.gz"
+      sha256 "d4bec81844865311b85ecf3dfa3901fddd70460e47abb4ffa6f34a495b224d14"
 
       define_method(:install) do
         bin.install "ktms-node"
@@ -29,15 +29,15 @@ class KtmsNode < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ai-process/ktms/releases/download/v1.5.2/ktms-node_1.5.2_linux_amd64.tar.gz"
-      sha256 "617ac5a4d5a69b65ab556f648a399a95c5a980eac00c9d4a4c489e97caf48514"
+      url "https://github.com/ai-process/ktms/releases/download/v1.5.3/ktms-node_1.5.3_linux_amd64.tar.gz"
+      sha256 "9f7cc22e747ca2b78419e6588035d34b5f8b8bfcf5c4f1e44fe780a44a316d98"
       define_method(:install) do
         bin.install "ktms-node"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ai-process/ktms/releases/download/v1.5.2/ktms-node_1.5.2_linux_arm64.tar.gz"
-      sha256 "fd5cfa0ca0817668280a102b0c85366f8f7d1639ba01f1893137d72291604180"
+      url "https://github.com/ai-process/ktms/releases/download/v1.5.3/ktms-node_1.5.3_linux_arm64.tar.gz"
+      sha256 "75fabfb757467401775d9a4d26f3a881c3b48e05fd8383d7f788b89ef4903cc1"
       define_method(:install) do
         bin.install "ktms-node"
       end
